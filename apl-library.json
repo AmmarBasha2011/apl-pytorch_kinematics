@@ -1,0 +1,20 @@
+{
+  "name": "pytorch_kinematics",
+  "package": "pytorch_kinematics",
+  "version": "1.0.0",
+  "title": "مكتبة pytorch_kinematics — مكتبة pytorch_kinematics للغة APL للغة APL",
+  "description": "مكتبة pytorch_kinematics للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_kinematics.",
+  "entry": "pytorch_kinematics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytorch_kinematics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytorch_kinematics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_kinematics"
+}
