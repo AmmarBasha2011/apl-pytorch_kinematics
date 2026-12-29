@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pytorch_kinematics للغة APL
 
 مكتبة pytorch_kinematics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytorch_kinematics`.
